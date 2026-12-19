@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://kittiborissza.github.io/web-projects/noi-uton-bori/sitemap.xml

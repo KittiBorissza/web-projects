@@ -1,0 +1,252 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="A proposed Invity positioning and growth workspace by Kitti Borissza. Interactive acquisition scenarios, local campaign concepts and experiment design."><title>Invity Growth Desk · Kitti Borissza</title><style>
+:root{--ink:#20342e;--orange:#f47b28;--paper:#f6f7f2;--muted:#728078;--line:#e1e6dc}*{box-sizing:border-box}body{margin:0;font:14px/1.55 system-ui,sans-serif;color:var(--ink);background:var(--paper)}button,input,select{font:inherit}button,a{touch-action:manipulation}button{cursor:pointer}a{color:#487c63}.shell{display:grid;grid-template-columns:210px 1fr;min-height:100vh}aside{background:white;border-right:1px solid var(--line);padding:28px 18px;position:sticky;top:0;height:100vh}.brand{font-size:28px;font-weight:850;letter-spacing:-1.5px}.brand span{color:var(--orange)}.caption{font-size:10px;letter-spacing:1.7px;text-transform:uppercase;font-weight:750;color:var(--muted)}nav{margin-top:32px;display:grid;gap:8px}nav button{background:none;border:0;border-radius:8px;text-align:left;padding:10px;color:var(--muted)}nav button.active{background:#eaf0e6;color:var(--ink);font-weight:700}.asidefoot{position:absolute;bottom:25px;font-size:11px;color:var(--muted);max-width:170px}main{min-width:0}.top{background:white;padding:18px 32px;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;font-size:12px}.badge{padding:4px 9px;border-radius:20px;background:#fff0e2;color:#a15e21;font-size:10px;font-weight:750}.wrap{max-width:1280px;margin:auto;padding:28px 36px 60px}h1{font-size:36px;letter-spacing:-1.7px;line-height:1.1;margin:9px 0 13px}h2{font-size:21px;letter-spacing:-.6px;margin:0 0 6px}h3{font-size:15px;margin:0 0 7px}p{margin:0 0 12px}.muted{color:var(--muted)}.intro{display:flex;justify-content:space-between;align-items:center;gap:15px;margin-bottom:23px}.btn{border:1px solid var(--line);border-radius:8px;background:white;color:var(--ink);padding:9px 14px;text-decoration:none;display:inline-block;font-weight:650;font-size:12px}.primary{background:var(--ink);color:white}.hero{background:var(--ink);color:white;border-radius:17px;padding:30px;display:grid;grid-template-columns:1.3fr .7fr;gap:35px}.hero h2{font-size:32px;line-height:1.15;margin:12px 0}.hero p{color:#c1d0c5}.hero .caption{color:#ffb477}.heroSide{border-left:1px solid #577065;padding-left:24px;align-self:center}.chip{font-size:10px;display:inline-block;border:1px solid #60776a;border-radius:20px;padding:4px 9px;margin:3px;color:#dce7df}.section{margin-top:28px}.sectionhead{display:flex;justify-content:space-between;align-items:center;margin-bottom:14px}.sectionhead p{font-size:12px;margin:0}.grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}.card{background:white;border:1px solid var(--line);border-radius:13px;padding:20px}.markets{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-bottom:15px}.market{padding:15px;text-align:left;border:1px solid var(--line);border-radius:11px;background:white;color:var(--ink)}.market.active{border-color:#6d9c80;box-shadow:0 3px 12px #20342e12}.market b{display:block;margin-top:7px}.market small{display:block;color:var(--muted);font-size:11px}.creative{border-radius:12px;background:#fff0df;padding:23px;min-height:255px;position:relative;overflow:hidden}.creative h3{font-size:29px;line-height:1.1;letter-spacing:-.9px;max-width:330px;margin:20px 0 13px;position:relative;z-index:1}.creative:after{content:'₿';position:absolute;right:8px;bottom:-55px;font-size:190px;color:#f47b2825;font-weight:900}.creative p{max-width:350px;position:relative;z-index:1}.creative .cta{font-size:12px;font-weight:800;display:inline-block;border-bottom:2px solid var(--orange);margin-top:7px}.fine{font-size:11px;color:var(--muted);margin-top:12px}.pillars{display:grid;gap:13px;margin-top:18px}.pillar{border-bottom:1px solid var(--line);padding-bottom:10px}.pillar b{font-size:12px}.pillar p{font-size:12px;color:var(--muted);margin:3px 0}.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:14px 0}.stat{padding:15px;border-radius:10px;background:#eff3eb}.stat span{font-size:11px;color:var(--muted);display:block}.stat strong{font-size:25px;letter-spacing:-1px}.controls{display:grid;grid-template-columns:1fr 1fr;gap:15px}.control label{font-size:12px;display:flex;justify-content:space-between;gap:8px;font-weight:650}.control input[type=range]{width:100%;accent-color:var(--orange)}select,input[type=number]{border:1px solid var(--line);border-radius:6px;padding:7px;background:white;color:var(--ink);max-width:100%}.scenarios{display:flex;gap:5px}.scenarios button{padding:7px 10px;border:1px solid var(--line);border-radius:7px;background:white;color:var(--ink);font-size:11px}.scenarios button.active{background:var(--ink);color:white}table{width:100%;border-collapse:collapse;font-size:12px}th{text-align:left;color:var(--muted);font-size:10px;text-transform:uppercase;letter-spacing:.7px}td,th{padding:11px 8px;border-bottom:1px solid var(--line)}td input{width:72px}td small{display:block;color:var(--muted)}.scroll{overflow:auto}.chart{width:100%;height:190px;margin-top:16px}.chart text{font:10px system-ui;fill:#7b887e}.legend{font-size:11px;color:var(--muted)}.legend span{display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--orange);margin:0 4px 0 10px}.callout{background:#eff4e9;border-left:3px solid #75a17c;padding:14px;font-size:12px;margin-top:16px}.test{border:1px solid var(--line);border-radius:9px;padding:15px;margin-top:11px}.test p{font-size:12px;color:var(--muted);margin:5px 0}.page{display:none}.page.active{display:block}.foot{margin-top:35px;text-align:center;font-size:11px;color:var(--muted)}.tabs{display:flex;gap:7px;margin:14px 0}.tabs .active{background:var(--ink);color:white}.spread{display:flex;justify-content:space-between;gap:10px;align-items:center}.source{padding:14px 0;border-bottom:1px solid var(--line)}.source p{font-size:12px;color:var(--muted)}@media(max-width:950px){.shell{grid-template-columns:155px 1fr}aside{padding:20px 10px}.wrap{padding:24px 20px}.grid,.hero{grid-template-columns:1fr}.heroSide{padding-left:0;border:0;border-top:1px solid #577065;padding-top:20px}.markets{grid-template-columns:1fr 1fr}h1{font-size:30px}}@media(max-width:600px){.shell{display:block}aside{position:static;height:auto;padding:13px 16px;border-right:0}.brand{font-size:24px}nav{margin-top:10px;display:flex;overflow:auto;gap:5px}nav button{white-space:nowrap;font-size:11px;padding:8px}.asidefoot{display:none}.top{padding:12px 16px}.wrap{padding:20px 14px}.intro{display:block}.intro .btn{margin-top:8px}.controls{grid-template-columns:1fr}.hero{padding:23px}.hero h2{font-size:28px}.stat{padding:10px}.stat strong{font-size:22px}.stats{gap:6px}td,th{padding:9px 5px}.card{padding:16px}}
+</style><link rel="stylesheet" href="marketing-strategy.css"><div class="shell"><aside><div class="brand">invity<span> /</span></div><div class="caption">Growth desk · concept</div><nav><button class="active" data-page="overview">◫ Overview</button><button data-page="forecast">⌁ Acquisition model</button><button data-page="experiments">✳ Experiments</button><button data-page="calendar">▣ Content rhythm</button><button data-page="evidence">◎ Evidence & assumptions</button></nav><div class="asidefoot">Proposed by Kitti Borissza<br>Independent application concept<br>Not an official Invity product</div></aside><main><header class="top"><span>Growth desk / <b id="breadcrumb">Overview</b></span><span class="badge">ILLUSTRATIVE MODEL</span></header><div class="wrap"><div class="intro"><div><div class="caption">Social growth · Czechia / Germany / Spain / Poland</div><h1>Make Bitcoin feel<br><span style="color:var(--orange)">within reach.</span></h1><p class="muted">Local conversations. Useful content. Measurable first purchases.</p></div><button class="btn primary" onclick="show('forecast')">Explore the forecast →</button></div>
+<div id="overview" class="page active"><div class="hero"><div><div class="caption">Positioning hypothesis</div><h2>Build your Bitcoin habit.<br>At your pace. With Invity.</h2><p>For Europeans who want to understand and own Bitcoin without turning it into a full-time hobby. A proposed creative direction around informed, deliberate action.</p><span class="chip">Understand before buying</span><span class="chip">Start at your own pace</span><span class="chip">Local voices, shared principles</span></div><div class="heroSide"><div class="caption">The learning question</div><h3 style="font-size:21px;margin:12px 0">Which message earns a first purchase—and a second?</h3><p style="font-size:12px">Evaluate trust, activation and repeat use together. Bitcoin can lose value; regular buying does not guarantee a profit.</p></div></div><section class="section"><div class="sectionhead"><div><h2>One product. Four local conversations.</h2><p class="muted">Market hypotheses to validate with local colleagues and audience research.</p></div></div><div class="markets" id="markets"></div><div class="grid"><div class="card"><div class="spread"><h3>The steady stack · campaign concept</h3><span class="badge" id="countryLabel"></span></div><div class="creative"><div class="caption">invity / Start with understanding</div><h3 id="headline"></h3><p id="copy"></p><span class="cta" id="cta"></span></div><p class="fine">Draft localization; native-language and product review required. Campaign copy is illustrative.</p></div><div class="card"><h3 id="angle"></h3><p class="muted" id="marketNote"></p><div class="pillars"><div class="pillar"><b>01 / Make the unfamiliar understandable</b><p>Explain one question at a time: volatility, recurring buys, fees and what happens after a purchase.</p></div><div class="pillar"><b>02 / Put people behind the product</b><p>Founder and team conversations that show how decisions are made. Route them through guests and local communities.</p></div><div class="pillar"><b>03 / Show the next step clearly</b><p>Product walkthroughs linked to a relevant learning page or purchase flow. Measure the journey beyond the click.</p></div></div><button class="btn" onclick="show('calendar')">See distribution rhythm →</button></div></div></section><section class="section grid"><div class="card"><div class="caption">Working priorities</div><h2>Trust → understanding → action</h2><p class="muted">A coordinated content system across social, owned education and paid tests. Adapt motivations and examples locally while keeping product facts consistent.</p><button class="btn" onclick="show('experiments')">Open experiment lab →</button></div><div class="card"><div class="caption">Sample economics · editable</div><h2>Compare outcomes, not just installs.</h2><p class="muted">Model paid media and referrals through to first purchase. Include reward costs, acquisition capacity and sensitivity to spend.</p><button class="btn" onclick="show('forecast')">Adjust the scenario →</button></div></section></div>
+<div id="forecast" class="page"><h2>Acquisition scenario planner</h2><p class="muted">Synthetic assumptions, not Invity actuals or a prediction. Media/reward costs only; salary and production excluded.</p><div class="card"><div class="controls"><div class="control"><label for="budget">Monthly acquisition budget <b id="budgetLabel"></b></label><input id="budget" type="range" min="1000" max="20000" step="250" value="4000"></div><div class="control"><label>Scenario</label><div class="scenarios"><button data-s=".7">Cautious</button><button class="active" data-s="1">Base</button><button data-s="1.3">Upside</button></div></div></div><div class="stats"><div class="stat"><span>Modelled installs</span><strong id="totalInstalls"></strong></div><div class="stat"><span>First buyers</span><strong id="totalBuyers"></strong></div><div class="stat"><span>Spend / first buyer</span><strong id="totalCpa"></strong></div></div><div class="scroll"><table><thead><tr><th>Channel</th><th>Weight*</th><th>Base CPI €</th><th>Install → buy %</th><th>Spend</th><th>Installs</th><th>Buyers</th><th>CPA</th></tr></thead><tbody id="channelRows"></tbody></table></div><p class="fine">*Weights normalize automatically. Base CPI applies at €1,000 per channel. CPI rises with spend: base × (1 + 0.15 × spend / €1,000) ÷ scenario factor. Buyers = installs × buy rate; scenario factor also adjusts buy rate (capped at 100%). Referral installs are capped at 150/month. Any unused referral allocation is reported below.</p><div class="callout" id="capacity"></div><h3 style="margin-top:20px">What happens if we spend more?</h3><svg id="chart" class="chart" viewBox="0 0 700 190" role="img" aria-label="Acquisition forecast sensitivity chart"></svg><div class="legend"><span></span>First buyers vs. budget at current channel mix. Diminishing efficiency is a model assumption.</div><div class="scroll"><table><thead><tr><th>Budget</th><th>Actual model spend</th><th>Installs</th><th>First buyers</th><th>CPA</th></tr></thead><tbody id="scaling"></tbody></table></div><div class="callout">Scale decision: replace assumptions with verified first-purchase cohorts, customer contribution and an agreed payback window. A low CPA alone does not establish profitability or incremental growth.</div><button class="btn" style="margin-top:15px" onclick="download()">Download current scenario CSV</button></div></div>
+<div id="experiments" class="page"><h2>Experiment lab</h2><p class="muted">Start with two channels in one market. Expand after learning, rather than dividing a small budget across every platform and country.</p><div class="grid"><div class="card"><h3>01 / Habit vs. first-step message</h3><p>Randomized A/B within an eligible paid platform, with equal audiences, timing and offer. Change the creative concept only.</p><div class="test"><b>A · Build a steady Bitcoin habit</b><p>Education about recurring buying, including volatility and loss risk.</p></div><div class="test"><b>B · Understand your first Bitcoin buy</b><p>A simple product walkthrough explaining the steps and fees.</p></div><p class="fine">Primary outcome: first purchase within 14 days of assignment. Guardrails: KYC completion, rejected transactions and 30-day repeat purchase. Allow the outcome window to mature.</p></div><div class="card"><h3>Can this test detect a useful change?</h3><label>Baseline conversion (%) <input id="baseline" type="number" value="5" min=".1" max="95" step=".1"></label><br><br><label>Relative lift to detect (%) <input id="lift" type="number" value="20" min="1" max="200"></label><div class="stat" style="margin-top:15px"><span>Approximate eligible users per arm</span><strong id="sampleSize"></strong></div><p class="fine" id="testDescription"></p><p class="fine">Normal-approximation two-proportion design, two-sided α = 5%, 80% power, equal allocation. Plan once before launch. Repeated peeking, clustered assignment and multiple comparisons require a different method.</p></div></div><div class="card section"><h3>02 / Creator-led explanation</h3><p>Test a local Bitcoin educator against brand-led explanation. Use the same offer and destination. Link performance to actual first buyers and 30-day activity. A channel comparison is observational unless randomized; do not call an attributed CPA difference causal lift.</p><h3>03 / Referral incrementality</h3><p>With enough volume, randomize eligible existing customers into offer and holdout cohorts. Include both sides of rewards, fulfillment and fraud. Track incremental new first buyers—not only referral-code redemptions.</p><div class="callout">Before launch: verify platform authorization, tracking consent, event definitions and product claims with the relevant owners. No live campaigns run from this workspace.</div></div></div>
+<div id="calendar" class="page"><h2>Two-week content and distribution rhythm</h2><p class="muted">Sample program with publication-relative dates. Each substantial asset has an audience, route to discovery and measurement plan.</p><div class="card scroll"><table><thead><tr><th>Slot</th><th>Source idea</th><th>Native asset</th><th>Distribution</th><th>Outcome</th></tr></thead><tbody><tr><td>Week 1 · Mon</td><td>What recurring buying can—and cannot—do</td><td>Carousel + short explainer</td><td>Local accounts; team commentary; education email</td><td>Qualified education visits</td></tr><tr><td>Week 1 · Wed</td><td>What happens after the first buy?</td><td>Product walkthrough</td><td>Social; onboarding link; eligible paid test</td><td>First-purchase completion</td></tr><tr><td>Week 1 · Fri</td><td>The question newcomers ask our team</td><td>Interview + 3 clips</td><td>Guest network; brand account; relevant community Q&A</td><td>Useful questions + referred visits</td></tr><tr><td>Week 2 · Tue</td><td>Fees, without the fine-print feeling</td><td>Annotated example using approved fees</td><td>Carousel; search landing page; email</td><td>Comprehension + activation</td></tr><tr><td>Week 2 · Thu</td><td>Volatility: plan before the price moves</td><td>Risk-aware explainer</td><td>Local creator; newsletter; brand discussion</td><td>Saves + quality visits</td></tr><tr><td>Week 2 · Fri</td><td>Your questions, answered</td><td>Live Q&A + edited recap</td><td>Partner invitation; participant follow-up; academy</td><td>Attendance + assisted first buys</td></tr></tbody></table></div><div class="grid section"><div class="card"><h3>Workflow</h3><p>Brief → product fact check → local-language review → compliance review where needed → publish → distribute → review outcomes.</p><p class="fine">Proposed ownership: social lead coordinates; local colleagues review language and relevance; product supplies facts; relevant legal owner approves regulated claims.</p></div><div class="card"><h3>Weekly learning review</h3><p>Which topics generated useful questions? Where did people leave the funnel? Which route brought repeat users? Turn those findings into the next brief.</p><p class="fine">Reserve distribution time alongside production. Reuse useful source material with a native format and a new purpose.</p></div></div></div>
+<div id="evidence" class="page"><h2>Evidence, assumptions and unknowns</h2><p class="muted">Prepared 24 October 2026. This is an independent application concept, not a report of Invity results.</p><div class="card"><div class="source"><h3>Company context</h3><p>Invity’s public history describes its 2019 origins within the SatoshiLabs ecosystem and its evolution into a Bitcoin app. Confirm live product features, availability and authorization before using this draft externally.</p><a href="https://www.invity.io/about-us" target="_blank" rel="noopener">Invity · About us ↗</a></div><div class="source"><h3>Acquisition context</h3><p>Public finance/crypto app reports can help establish a starting range. No published average is used as an Invity customer acquisition cost here. Every planner value is synthetic.</p><a href="https://www.adjust.com/resources/ebooks/finance-app-insights/" target="_blank" rel="noopener">Adjust · Finance app insights ↗</a></div><div class="source"><h3>Advertising eligibility</h3><p>Google’s crypto policy requires applicable licensing and certification in eligible markets. Invity’s exact platform approvals have not been verified in this concept.</p><a href="https://support.google.com/adspolicy/answer/14009787?hl=en" target="_blank" rel="noopener">Google · Cryptocurrency advertising policy ↗</a></div><div class="source"><h3>Budget philosophy</h3><p>Build from per-customer economics and observable funnel inputs. Kawasaki’s essay describes bottom-up forecasting and accounting for marketing costs; it is historical guidance, not a current channel benchmark.</p><a href="https://guykawasaki.com/the_art_of_proj/" target="_blank" rel="noopener">Guy Kawasaki · The Art of Projections ↗</a></div><div class="callout"><b>Needed for a decision-grade model</b><br>Actual channel spend, install and KYC cohorts, first-purchase rates and lags, referral reward terms, fraud exclusions, contribution per retained customer, retention, market approvals and the original job brief. The four markets come from the application discussion; market motivations are hypotheses, not research findings.</div></div></div>
+<section id="campaign-experience" class="page" aria-labelledby="campaign-experience-title">
+  <div class="caption">Selected work · Kitti Borissza</div>
+  <h2 id="campaign-experience-title">Campaigns and conversion tracking</h2>
+  <p class="muted">Examples from my own work, followed by a measurement plan for Invity. Each case shows what I did and what the reporting could establish.</p>
+  <div class="two section">
+    <article class="card">
+      <div class="caption">Crowdfunding and e-commerce</div>
+      <h3>Liber8 / tago arc</h3>
+      <p>I worked with Indiegogo on purchase confirmation tracking and remarketing. For the separate Liber8 shop, I set Google Analytics goals and briefed developers on Facebook events for cart adds, registrations and purchases. I reported funnel activity and acquisition sources.</p>
+      <p><b>$104,407 raised against a $40,000 goal.</b> This was the team’s Indiegogo campaign total across channels.</p>
+      <a href="https://www.backerkit.com/projects/tago-arc-one-e-ink-bracelet-with-endless-designs" target="_blank" rel="noopener noreferrer">Public campaign result ↗</a>
+    </article>
+    <article class="card">
+      <div class="caption">Paid social and retargeting</div>
+      <h3>Consumer e-commerce</h3>
+      <p>I generated the Facebook pixel, worked with the webshop team on implementation and ran conversion and retargeting campaigns. I checked the store’s order totals against Analytics and reported the purchases the platform credited to paid social.</p>
+      <p class="fine"><b>Reporting distinction:</b> an attributed order is the platform’s assignment of credit. Incremental orders need a separate test.</p>
+    </article>
+    <article class="card">
+      <div class="caption">Lead acquisition and CRM</div>
+      <h3>GamerHours</h3>
+      <p>On an esports coaching marketplace, I worked with engineering on routing Facebook Lead Ads into Mailchimp and the product database. I organised Mixpanel testing and worked on lifecycle emails for incomplete registration and first account top-ups.</p>
+      <p class="fine">The setup and email tests are documented. I have no verified top-up totals by ad.</p>
+    </article>
+    <article class="card">
+      <div class="caption">Analytics and fundraising</div>
+      <h3>Artemisszió</h3>
+      <p>I added Analytics and tagged social links for an Indiegogo campaign and ran Facebook remarketing to page visitors who had yet to contribute. The team reached its HUF 400,000 fundraising target for a school programme on migration.</p>
+      <p class="fine">The amount is the overall fundraiser result. A separate donation total for remarketing is unavailable.</p>
+    </article>
+  </div>
+  <div class="card section">
+    <div class="caption">Proposed for Invity</div>
+    <h3>How I’d measure the first completed buy</h3>
+    <ol>
+      <li><b>Tag the entry point.</b> Agree campaign naming and tracking links for paid social, organic and creators, by market.</li>
+      <li><b>Agree what counts.</b> Work with product and engineering to define the first successfully completed purchase and verify that it appears once per customer in Invity’s attribution setup.</li>
+      <li><b>Check before scaling.</b> Test the journey from a tagged link, reconcile attributed events with product totals, and report cost per attributed first buyer plus the share with an unknown source. Review repeat use and Auto Buy adoption separately.</li>
+    </ol>
+    <p class="fine">This is a measurement proposal for Invity’s team to validate against its existing tools and privacy requirements.</p>
+  </div>
+  <p class="section"><a href="https://kittiborissza.github.io/web-projects/bitcoin-meme-21/" target="_blank" rel="noopener noreferrer">Bitcoin Meme Quiz · my 21-question community project ↗</a></p>
+</section>
+<section id="marketing-strategy" class="page" aria-labelledby="marketing-strategy-title">
+<header>
+  <div class="label">Invity Growth Desk · Independent application proposal</div>
+  <h1 id="marketing-strategy-title">Marketing Strategy &amp; Experiments</h1>
+  <p class="muted">Kitti Borissza · Social Media Lead application · Five-minute walkthrough · November 2026</p>
+</header>
+
+<!-- ========== WHAT I'D DO FIRST ========== -->
+<section class="hero">
+  <div class="label">What I’d do first</div>
+  <p><strong>Focus on Bitcoin-aware Europeans who already understand long-term stacking but have not yet formed a reliable Auto Buy habit.</strong> Pilot in <strong>Czechia</strong>. Primary use case: practical recurring-buy activation and first completed purchase. Keep <strong>Turbo Buy</strong> clearly distinct as an advanced product with its own review process and risk framing.</p>
+  <p class="muted">Channels work as one system: organic social + community replies surface practical questions → local creators demonstrate the journey with tracked links → paid amplifies only proven organic/creator assets → CRM activates eligible signed-up-but-not-yet-purchased users. Destination and offer held constant where possible so differences are attributable.</p>
+</section>
+
+<!-- ========== WHY THIS FOCUS ========== -->
+<h2>Why this focus</h2>
+<p>Public positioning (product site, job brief, recent content) centres regulated, accumulation-first tools for people who already know Bitcoin. Auto Buy is the foundation; Turbo Buy is the +60% buying-power overlay with explicit fee and risk framing. Czechia offers the densest local community, events, language match, MiCA pioneer status and measurement velocity for a new social lead. Germany is the natural second market (larger addressable audience + recent Blocktrainer partnership).</p>
+
+<div class="grid-2">
+  <div class="card">
+    <h3>Public evidence</h3>
+    <ul>
+      <li>Job brief: audience “knows Bitcoin well”; optimise to first transactions; Auto Buy &amp; Turbo Buy called out separately.</li>
+      <li>Product site &amp; app: accumulation-first, Auto Buy as set-and-forget, Turbo as advanced.</li>
+      <li>Recent media (CzechCrunch 3 Nov 2026) and blog posts treat Turbo as distinct with its own economics.</li>
+      <li>Czech roots (SatoshiLabs lineage, first CNB MiCA registration, local events, Bank iD).</li>
+    </ul>
+  </div>
+  <div class="card">
+    <h3>What would change my mind</h3>
+    <ul>
+      <li>Internal data showing higher first-purchase or Auto Buy conversion from another market (e.g. Germany/Spain).</li>
+      <li>Turbo-qualified users converting and retaining at materially higher rates with acceptable risk metrics.</li>
+      <li>Saturated Czech creator/community inventory or regulatory friction that blocks velocity.</li>
+    </ul>
+  </div>
+</div>
+
+<p class="muted"><strong>Inference vs unknowns:</strong> Czechia is inferred as highest-velocity pilot from public density and product history. Actual conversion rates by market/channel, current CPA baselines, Auto Buy adoption, Turbo risk metrics, creator pipeline and paid eligibility remain unknown without internal data.</p>
+
+<!-- ========== FIRST 30 DAYS ========== -->
+<h2>First 30 days</h2>
+<ol>
+  <li><strong>Days 1–7 — Foundations.</strong> Align with product, engineering and CRM on event definitions (first completed purchase, Auto Buy activation, source tagging, unknown-source share). Inventory current organic performance, creator relationships and paid creative. Map Czech Bitcoin creators and event calendar. Confirm platform ad eligibility and compliance review process. Draft and compliance-review the two priority experiment briefs.</li>
+  <li><strong>Days 8–21 — Launch + operating rhythm.</strong> Publish practical Auto Buy walkthrough content (organic + community replies). Activate 3–5 local creators with tracked links/codes. Stand up measurement: tagged click → sign-up → first completed purchase, with lag and unknown-source visibility. Begin CRM activation test design with product/CRM owners.</li>
+  <li><strong>Days 22–30 — Review &amp; decide.</strong> Read first results against decision rules (volume permitting). Document learnings, kill or iterate, prepare scale or next-market brief. Deliver first management report: reach/engagement, qualified traffic, attributed first purchases, cost per attributed first purchase, Auto Buy adoption, unknown-source share.</li>
+</ol>
+<p class="muted">Owner: Social Media Lead (hands-on). Dependencies: product event definitions, compliance sign-off on claims, CRM audience rules, platform ad accounts/approvals.</p>
+
+<!-- ========== EXPERIMENT BACKLOG ========== -->
+<h2>Experiment backlog</h2>
+<p>Four to six experiments. Order revised slightly from the candidate list on the basis of public evidence (strong product focus on Auto Buy as foundation, recent Turbo media, Czech density). Primary acquisition metrics: <strong>first completed Invity purchases</strong> and <strong>cost per attributed first purchase</strong>. Engagement, qualified traffic and sign-ups used diagnostically. Repeat use and Auto Buy adoption tracked separately. Thresholds set only after seeing baseline volume and conversion lag. Sample numbers are illustrative only.</p>
+
+<div class="scroll" role="region" aria-label="Experiment backlog" tabindex="0">
+<table>
+  <thead>
+    <tr>
+      <th>#</th>
+      <th>Experiment</th>
+      <th>Primary metric</th>
+      <th>Window</th>
+      <th>Decision (illustrative)</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>1</td>
+      <td>Auto Buy content — practical walkthrough vs feature-led post (same audience, placement, destination)</td>
+      <td>Cost / attributed first purchase + volume</td>
+      <td>14–21 days</td>
+      <td>Scale if ≥20% relative improvement and volume supports; iterate once; stop if worse + low engagement</td>
+    </tr>
+    <tr>
+      <td>2</td>
+      <td>Bitcoin creators (Czech) — small group with tracked links/codes; separate direct attribution from any incremental-lift claim</td>
+      <td>Attributed first purchases &amp; CPA; secondary 30-day Auto Buy</td>
+      <td>21–28 days</td>
+      <td>Expand best performers if CPA competitive vs organic baseline; do not claim incrementality without holdout</td>
+    </tr>
+    <tr>
+      <td>3</td>
+      <td>Paid amplification — approved proven organic/creator asset vs existing paid creative (eligible markets only)</td>
+      <td>Cost / attributed first purchase</td>
+      <td>14 days</td>
+      <td>Scale winner; pause loser; re-test only after creative refresh</td>
+    </tr>
+    <tr>
+      <td>4</td>
+      <td>CRM activation — useful product explainer to eligible users who signed up but have not completed first purchase</td>
+      <td>First-purchase rate lift vs comparison group</td>
+      <td>14–21 days</td>
+      <td>Scale if meaningful lift and positive contribution; otherwise refine message or audience</td>
+    </tr>
+    <tr>
+      <td>5</td>
+      <td>(Backlog) Referral friction reduction</td>
+      <td>Referral-attributed first purchases</td>
+      <td>21 days</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>6</td>
+      <td>(Backlog) Turbo-qualified secondary test — only after Auto Buy foundation is solid; risk-framed; separate review process</td>
+      <td>Turbo activation among eligible + retention/risk metrics</td>
+      <td>Longer</td>
+      <td>Separate advanced-product review</td>
+    </tr>
+  </tbody>
+</table>
+</div>
+
+<!-- ========== EXPANDABLE BRIEFS ========== -->
+<h2>Launch-ready briefs</h2>
+
+<details open>
+  <summary>Experiment 1 — Auto Buy content</summary>
+  <p><span class="tag">Priority 1</span> <span class="tag">Organic + light paid</span></p>
+  <p><strong>Hypothesis.</strong> A practical, step-by-step recurring-buy walkthrough (how to set amount + frequency, what happens on the first buy, fees visible, volatility framed factually) will drive more first completed purchases than a product-feature post that leads with “Auto Buy / set it and forget it” language, holding audience, placement and destination constant.</p>
+  <p><strong>Audience / market / channel.</strong> Bitcoin-aware Czech users already following Invity or overlapping Bitcoin accounts on X and Instagram (primary). Organic first; light paid boost of the winner only. Destination: same tracked app deep-link / landing flow.</p>
+  <p><strong>Creative / journey change.</strong><br>
+  A — Practical walkthrough: screen-level or annotated steps, plain language, explicit “no guarantee of profit / Bitcoin can fall”.<br>
+  B — Feature-led post: benefits of automation; any backtested framing only if compliance-cleared.</p>
+  <p><strong>Comparison.</strong> Randomised or sequential A/B with equal reach/timing where the platform allows; otherwise matched organic performance + controlled boost of each.</p>
+  <p><strong>Primary metric.</strong> Attributed first completed purchases and cost per attributed first purchase.<br>
+  <strong>Guardrails.</strong> KYC completion rate, rejected transactions, 30-day repeat / Auto Buy activation, compliance flags, unknown-source share.</p>
+  <p><strong>Measurement window.</strong> 14–21 days after click (allow conversion lag).</p>
+  <p><strong>Decision rule.</strong> Scale the winner if relative improvement ≥20% and absolute volume supports confidence; iterate the loser once; stop both if neither clears a pre-agreed floor CPA or if engagement is negligible.</p>
+  <p><strong>Owner.</strong> Social Media Lead.<br>
+  <strong>Launch dependencies.</strong> Compliance review of both creatives; UTM/MMP tagging live and validated; product confirmation of the “first completed purchase” event definition.</p>
+</details>
+
+<details>
+  <summary>Experiment 2 — Bitcoin creators (Czech pilot)</summary>
+  <p><span class="tag">Priority 2</span> <span class="tag">Creator</span></p>
+  <p><strong>Hypothesis.</strong> A small group (3–5) of local Bitcoin educators/creators using unique tracked links or codes will generate measurable attributed first purchases at an acceptable CPA. Direct attribution is reported separately from any claim of incremental lift (which requires a holdout or geo design later).</p>
+  <p><strong>Audience / market / channel.</strong> Czech Bitcoin-interested audiences reached by the selected creators (YouTube, X, Instagram, newsletters, local meetups).</p>
+  <p><strong>Creative / journey change.</strong> Creator-led practical explanation of setting up a recurring buy on Invity (their voice, Invity fact-checked). Clear disclosure, unique code/link, same destination as organic tests.</p>
+  <p><strong>Comparison.</strong> Pre/post or matched non-creator periods; later add holdout if volume allows. Do not treat attributed CPA difference as causal lift.</p>
+  <p><strong>Primary metric.</strong> Directly attributed first completed purchases and cost per attributed first purchase (creator fee + any boost). Secondary: 30-day Auto Buy adoption among those buyers.<br>
+  <strong>Guardrails.</strong> Brand safety, disclosure compliance, fraud/invalid traffic, creator content review.</p>
+  <p><strong>Measurement window.</strong> 21–28 days.</p>
+  <p><strong>Decision rule.</strong> Renew/expand top performers whose CPA is competitive with organic baseline and who drive Auto Buy adoption; pause low-volume or off-brand; never claim “incremental” without proper design.</p>
+  <p><strong>Owner.</strong> Social Media Lead (briefing + tracking); local market input for creator shortlist.<br>
+  <strong>Launch dependencies.</strong> Creator contracts with tracking obligations; compliance review of scripts/claims; unique codes live in the attribution system.</p>
+</details>
+
+<details>
+  <summary>Experiment 3 — Paid amplification (summary)</summary>
+  <p>Test an approved, proven organic or creator asset against existing paid creative. Account for market eligibility and platform ad approvals. Primary metric: cost per attributed first purchase. Window: 14 days. Scale the winner; pause the loser. Only run in markets where crypto ads are approved.</p>
+</details>
+
+<details>
+  <summary>Experiment 4 — CRM activation (summary)</summary>
+  <p>Useful product explainer for eligible users who signed up but have not completed their first purchase. Work with product and CRM on audience rules and the comparison group. Primary metric: first-purchase rate lift. Window: 14–21 days. Scale only if lift is meaningful and contribution-positive.</p>
+</details>
+
+<!-- ========== HOW TO TELL IF IT WORKED ========== -->
+<h2>How to tell if it worked</h2>
+<ul>
+  <li><strong>Core acquisition measures.</strong> First completed Invity purchases (definition agreed with product/engineering) and cost per attributed first purchase.</li>
+  <li><strong>Journey visibility.</strong> Tagged click (UTM / MMP / promo code) → app open / sign-up → KYC → first successful purchase. Explicitly report the share of purchases whose source remains unknown and work to reduce it.</li>
+  <li><strong>Diagnostic metrics.</strong> Engagement quality, qualified traffic, sign-up rate, funnel drop-off points.</li>
+  <li><strong>Retention / product metrics (tracked separately).</strong> Repeat purchase within 30 days, Auto Buy activation and continued execution. Turbo activation only among eligible advanced users, under its own review process.</li>
+  <li><strong>Validation process.</strong> Joint session with product and engineering to confirm event firing, deduplication and privacy constraints. End-to-end test of tagged journeys before scale. Monthly reconciliation of marketing-attributed purchases vs product totals. Thresholds (minimum detectable effect, floor CPA, required volume) set only after observing baseline volume and typical conversion lag.</li>
+</ul>
+
+<div class="note">
+  <strong>Evidence that would change course:</strong> Materially better CPA or volume from another market or from Turbo-led messaging (with risk metrics intact); rising unknown-source share that cannot be diagnosed; compliance or platform-approval friction that blocks testing velocity.
+</div>
+
+<!-- ========== SOURCES ========== -->
+<h2>Sources &amp; observations (dated)</h2>
+<ul>
+  <li><strong>Job ad</strong> (StartupJobs, accessed Nov 2026): audience “knows Bitcoin well”; channels X / Instagram / Facebook / LinkedIn / YouTube; optimise to first transactions; creator programme; Auto Buy &amp; Turbo Buy named separately.</li>
+  <li><strong>Invity product site &amp; app pages</strong> (Nov 2026): accumulation positioning, Auto Buy as foundation, Turbo Buy +60% with 9.9% fee framing, MiCA / CNB, BitGo custody, 30k+ users, $2B brokered.</li>
+  <li><strong>Recent public content:</strong> CzechCrunch Turbo coverage (3 Nov 2026), blog posts on Turbo performance and fee cut, referral updates, MiCA messaging, event presence (Bitcoin Amsterdam, local Czech events).</li>
+  <li><strong>Social sample</strong> (X @invity_io, Instagram @invity.io, late Oct–early Nov 2026): product education, event amplification, founder podcasts, referral, Turbo fee messaging; partnership posts (e.g. Blocktrainer).</li>
+  <li><strong>Comparables:</strong> European Bitcoin-only / DCA-focused apps (Relai, 21bitcoin, Pocket) emphasise simple recurring plans and varying custody models.</li>
+</ul>
+<p class="muted">What Invity publicly says or does is separated above from inference (Czechia as highest-velocity pilot) and from what requires internal data (actual funnel conversion by market/channel, current CPA baselines, Auto Buy adoption rates, Turbo risk metrics, creator pipeline, paid eligibility status, CRM audience sizes).</p>
+
+<footer>
+  <p><strong>Independent application proposal · Kitti Borissza · November 2026</strong><br>
+  Not an official Invity document. Current conversion rates, budgets and channel performance treated as unknown unless publicly sourced.<br>
+  Intended as a sibling page or linked section from the <a href="https://kittiborissza.github.io/web-projects/invity-growth-desk-kitti/">Invity Growth Desk</a>. Match existing visual language and preserve access settings when integrating. Mobile-first; no external dependencies.</p>
+</footer>
+</section>
+<footer class="foot">Concept by Kitti Borissza · Positioning proposals and simulated economics · Not affiliated with Invity</footer></div></main></div>
+<script>
+const $=id=>document.getElementById(id), money=n=>'€'+Math.round(n).toLocaleString('en'), num=n=>Math.round(n).toLocaleString('en');
+function show(id){document.querySelectorAll('.page').forEach(e=>e.classList.toggle('active',e.id===id));document.querySelectorAll('nav button').forEach(e=>e.classList.toggle('active',e.dataset.page===id));$('breadcrumb').textContent=document.querySelector('nav button[data-page="'+id+'"]').textContent.slice(2);window.scrollTo({top:0,behavior:'smooth'})}document.querySelectorAll('nav button').forEach(e=>e.onclick=()=>show(e.dataset.page));
+const markets=[['CZ','🇨🇿','Czechia','Familiar roots, useful next steps','Malé kroky. Vlastním tempem.','Zjistěte, jak Bitcoin funguje. Rozhodněte se podle sebe.','Zjistit více','Test familiarity with the SatoshiLabs story against a product-first introduction.'],['DE','🇩🇪','Germany','Clarity and deliberate decisions','Bitcoin verstehen. In deinem Tempo.','Informiere dich, lerne die Risiken kennen und entscheide selbst.','Mehr erfahren','Test a transparent process explanation against a recurring-buy habit message.'],['ES','🇪🇸','Spain','An approachable first step','Bitcoin, a tu ritmo.','Conoce cómo funciona, entiende los riesgos y decide por ti.','Descubre más','Test a conversational local educator against a direct product walkthrough.'],['PL','🇵🇱','Poland','Practical understanding','Bitcoin w Twoim tempie.','Poznaj zasady, zrozum ryzyko i zdecyduj samodzielnie.','Dowiedz się więcej','Test practical step-by-step education against an audience-question format.']];
+$('markets').innerHTML=markets.map((m,i)=>'<button class="market" onclick="market('+i+')"><span>'+m[1]+'</span><b>'+m[2]+'</b><small>'+m[3]+'</small></button>').join('');function market(i){let m=markets[i];document.querySelectorAll('.market').forEach((e,j)=>{e.classList.toggle('active',i===j);e.setAttribute('aria-pressed',i===j)});$('countryLabel').textContent=m[0]+' · DRAFT';$('headline').textContent=m[4];$('copy').textContent=m[5];$('cta').textContent=m[6]+' →';$('angle').textContent=m[3];$('marketNote').textContent=m[7]}market(0);
+let channels=[{name:'Paid social',w:45,cpi:5,buy:8},{name:'Search',w:35,cpi:8,buy:15},{name:'Creator placement',w:10,cpi:6,buy:12},{name:'Referral',w:10,cpi:3,buy:22}],factor=1;
+function model(b){let sw=channels.reduce((s,c)=>s+c.w,0)||1;return channels.map((c,i)=>{let allocated=b*c.w/sw,cpi=c.cpi*(1+.15*allocated/1000)/factor,installs=allocated/cpi;if(i===3)installs=Math.min(installs,150);let spend=installs*cpi,buyers=installs*Math.min(c.buy*factor/100,1);return {...c,allocated,cpi,installs,spend,buyers,cpa:buyers?spend/buyers:0}})}function sum(rows){return rows.reduce((s,r)=>({spend:s.spend+r.spend,installs:s.installs+r.installs,buyers:s.buyers+r.buyers}),{spend:0,installs:0,buyers:0})}
+function initRows(){$('channelRows').innerHTML=channels.map((c,i)=>'<tr><td><b>'+c.name+'</b><small>'+(i===3?'Rewards + operation placeholder':'Approval/measurement required')+'</small></td><td><input aria-label="'+c.name+' weight" type="number" min="0" max="100" value="'+c.w+'" oninput="edit('+i+',\'w\',this.value)"></td><td><input aria-label="'+c.name+' base CPI" type="number" min=".1" step=".1" value="'+c.cpi+'" oninput="edit('+i+',\'cpi\',this.value)"></td><td><input aria-label="'+c.name+' install to buyer percent" type="number" min="0" max="100" value="'+c.buy+'" oninput="edit('+i+',\'buy\',this.value)"></td><td id="sp'+i+'"></td><td id="in'+i+'"></td><td id="bu'+i+'"></td><td id="cp'+i+'"></td></tr>').join('')}function edit(i,k,v){channels[i][k]=Math.max(k==='cpi'?.1:0,Math.min(k==='buy'?100:10000,Number(v)||0));calc()}
+function calc(){let b=+$('budget').value,rows=model(b),t=sum(rows);$('budgetLabel').textContent=money(b);$('totalInstalls').textContent=num(t.installs);$('totalBuyers').textContent=num(t.buyers);$('totalCpa').textContent=t.buyers?money(t.spend/t.buyers):'—';rows.forEach((r,i)=>{$('sp'+i).textContent=money(r.spend);$('in'+i).textContent=num(r.installs);$('bu'+i).textContent=num(r.buyers);$('cp'+i).textContent=r.buyers?money(r.cpa):'—'});$('capacity').textContent='Modelled spend: '+money(t.spend)+'. Unused allocation: '+money(b-t.spend)+'. Referral capacity is limited by the assumed eligible customer base; the cheapest channel cannot grow without limit.';let pts=[.5,.75,1,1.25,1.5].map(k=>({b:b*k,...sum(model(b*k))}));$('scaling').innerHTML=pts.map(t=>'<tr><td>'+money(t.b)+'</td><td>'+money(t.spend)+'</td><td>'+num(t.installs)+'</td><td>'+num(t.buyers)+'</td><td>'+(t.buyers?money(t.spend/t.buyers):'—')+'</td></tr>').join('');let max=Math.max(1,...pts.map(p=>p.buyers))*1.2;let xy=pts.map((p,i)=>[50+i*145,155-130*p.buyers/max]);$('chart').innerHTML='<line x1="40" y1="155" x2="655" y2="155" stroke="#dce4d7"/><polyline points="'+xy.map(x=>x.join(',')).join(' ')+'" fill="none" stroke="#f47b28" stroke-width="3"/>'+xy.map((p,i)=>'<circle cx="'+p[0]+'" cy="'+p[1]+'" r="5" fill="#f47b28"/><text x="'+p[0]+'" y="'+(p[1]-12)+'" text-anchor="middle">'+num(pts[i].buyers)+' buyers</text><text x="'+p[0]+'" y="180" text-anchor="middle">'+money(pts[i].b)+'</text>').join('')}
+$('budget').oninput=calc;document.querySelectorAll('[data-s]').forEach(e=>e.onclick=()=>{factor=+e.dataset.s;document.querySelectorAll('[data-s]').forEach(b=>b.classList.toggle('active',b===e));calc()});initRows();calc();
+function sample(){let p1=+$('baseline').value/100,delta=p1*(+$('lift').value/100),p2=p1+delta;if(!(p1>0&&p1<1&&delta>0&&p2<1)){$('sampleSize').textContent='Check inputs';$('testDescription').textContent='Both conversion rates must be between 0% and 100%.';return}let p=(p1+p2)/2,n=Math.ceil(Math.pow(1.96*Math.sqrt(2*p*(1-p))+.8416*Math.sqrt(p1*(1-p1)+p2*(1-p2)),2)/delta**2);$('sampleSize').textContent=num(n);$('testDescription').textContent='Detect '+(100*p1).toFixed(1)+'% → '+(100*p2).toFixed(1)+'%. Total approximately '+num(2*n)+' eligible users. This is a planning calculation, not a significance result.'}$('baseline').oninput=sample;$('lift').oninput=sample;sample();
+function download(){let b=+$('budget').value,rows=model(b),csv='Illustrative assumptions - not Invity actuals\nChannel,Weight,Base CPI EUR,Install to buy percent,Model spend EUR,Installs,First buyers,CPA EUR\n'+rows.map(r=>[r.name,r.w,r.cpi.toFixed(2),r.buy,r.spend.toFixed(2),r.installs.toFixed(1),r.buyers.toFixed(1),r.cpa.toFixed(2)].join(',')).join('\n');let u=URL.createObjectURL(new Blob([csv],{type:'text/csv'})),a=document.createElement('a');a.href=u;a.download='invity-illustrative-scenario.csv';a.click();setTimeout(()=>URL.revokeObjectURL(u),1000)}
+</script><script src="growth-research.js"></script><script src="presentation.js"></script><script src="alignment.js"></script></html>

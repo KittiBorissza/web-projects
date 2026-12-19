@@ -1,0 +1,3 @@
+# Preview: allow crawlers to read the noindex directive on every page.
+User-agent: *
+Allow: /

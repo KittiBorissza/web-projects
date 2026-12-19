@@ -1,0 +1,11 @@
+BEGIN:VCARD
+VERSION:3.0
+N:Napalatti Közösségi Tér;;;;
+FN:Napalatti Közösségi Tér
+ORG:Napalatti Közösségi Tér
+TEL;TYPE=WORK,VOICE:+36305205533
+EMAIL:info@napalatti.hu
+ADR;TYPE=WORK:;;Kinizsi utca 37.;Budapest;;1092;Hungary
+URL:https://napalatti.hu/
+NOTE:Bérlőknek hétköznap 9–17 óráig. Programügyben keresd a szervezőt.
+END:VCARD

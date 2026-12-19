@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="hu">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow,noarchive,noimageindex">
+<meta name="referrer" content="no-referrer">
+<title>Csernok Gyula — Fotográfia</title>
+<link rel="preload" href="bodoni-moda-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+<body>
+<main>
+<header class="mast"><h1>Csernok Gyula</h1><span>Fotográfus</span></header>
+<section aria-label="Fotósorozatok" class="covers">
+<button onclick="showSet(0)"><img src="2.jpg" alt="" fetchpriority="high"><span>Ég és Föld</span></button>
+<button onclick="showSet(1)"><img src="48.jpg" alt=""><span>Színpad és események</span></button>
+<button onclick="showSet(2)"><img src="w15.jpg" alt=""><span>Esküvők</span></button>
+</section>
+<nav><button onclick="about.showModal()">Rólam</button><button onclick="pressList.showModal()">Megjelenések</button><button onclick="contact.showModal()">Kapcsolat</button></nav>
+</main>
+<dialog id="about" class="page"><button class="close" aria-label="Bezárás" onclick="this.parentElement.close()">×</button><article><h2>Csernok Gyula</h2>
+<p>Az esküvőkön azokat a mozdulatokat keresem, amiket senki nem kér a másiktól. Egy félrenézést a szertartás alatt, egy ölelést a táncparkett szélén. Igyekszem közben észrevétlen maradni.</p>
+<p>Egy napfogyatkozásnál néha hónapokkal előre tudom, hol kell állnom. Liverpoolban a tornyon ülő madárszobrot még otthon kinéztem. A sirályra nem számítottam.</p>
+<button class="line" onclick="about.close();pressList.showModal()">Öt alkalommal a hónap asztrofotója a National Geographic magyar kiadásában</button>
+<h3>Expedíciók</h3>
+<div id="world" aria-label="Fotózási helyszínek"></div><div id="places"></div><button class="trip"><img alt=""><span></span></button>
+</article></dialog><dialog id="pressList" class="page"><button class="close" aria-label="Bezárás" onclick="this.parentElement.close()">×</button><article><h2>Megjelenések</h2><section><a href="https://magyarasztrofotosok.hu/csillagkepek2026/?a=exh&i=6582" target="_blank" rel="noopener noreferrer"><small>2026</small><div>Csillag-Képek<span>Országos Asztrofotó Kiállítás · Teljes napfogyatkozás</span></div></a><a href="https://ng.24.hu/tudomany/2026/08/31/augusztus-asztrofotoja-2026-napfogyatkozas/" target="_blank" rel="noopener noreferrer"><small>2026</small><div>National Geographic<span>A hónap asztrofotója · Castrojeriz</span></div></a><a href="https://ng.24.hu/tudomany/2025/03/31/national-geographic-magazin-2025-aprilis-honap-asztrofotoja-napfogyatkozas/" target="_blank" rel="noopener noreferrer"><small>2025</small><div>National Geographic<span>A hónap asztrofotója · Liverpool</span></div></a><a href="https://www.idokep.hu/hirek/igy-hullamzott-a-kodtenger-a-borzsony-felett" target="_blank" rel="noopener noreferrer"><small>2025</small><div>Időkép<span>Hullámzó ködtenger a Börzsönyben</span></div></a><a href="https://static1.squarespace.com/static/6571f1335d1d2c074f4a1358/t/68483cf57b93862761a02be6/1749564671315/OLA%2BVac%2BLiving%2BLab%2BStory%2B20250609%2Bcomp.pdf#page=20" target="_blank" rel="noopener noreferrer"><small>2025</small><div>Vác Living Lab<span>Közösségi programok az erdőben · képriport, PDF</span></div></a><a href="https://borsonline.origo.hu/celeb/2025/04/dr-brs-felepules-uj-dal" target="_blank" rel="noopener noreferrer"><small>2025</small><div>Bors<span>DR BRS · sajtófotók</span></div></a><a href="https://bdz.hu/albumok/la-voce-vita/" target="_blank" rel="noopener noreferrer"><small>2024</small><div>Budafoki Dohnányi Zenekar<span>La Voce Vita · koncertgaléria</span></div></a><a href="https://ng.24.hu/fold/2024/04/30/a-honap-asztrofotoja-2024-aprilis-napfogyatkozas/" target="_blank" rel="noopener noreferrer"><small>2024</small><div>National Geographic<span>A hónap asztrofotója · Québec</span></div></a><a href="https://www.csillagaszat.hu/a-het-kepe/varazslatos-balatoni-ejszaka/" target="_blank" rel="noopener noreferrer"><small>2021</small><div>Magyar Csillagászati Egyesület<span>A hét képe · Balatonberény</span></div></a><a href="https://ng.24.hu/termeszet/2021/02/28/2021-februar-asztrofotoja-dunakanyar-a-mar-regota-megalmodott-pillanatban/" target="_blank" rel="noopener noreferrer"><small>2021</small><div>National Geographic<span>A hónap asztrofotója · Dunakanyar</span></div></a><a href="https://ng.24.hu/fold/2020/12/31/2020-december-asztrofotoja-geminida-meteoreso/" target="_blank" rel="noopener noreferrer"><small>2020</small><div>National Geographic<span>A hónap asztrofotója · Geminidák</span></div></a><a href="https://ng.24.hu/termeszet/2019/12/29/napfogyatkozas-omanban/" target="_blank" rel="noopener noreferrer"><small>2019</small><div>National Geographic<span>Omán · szöveg és fotók</span></div></a><a href="https://www.csillagaszat.hu/a-het-kepe/teljes-napfogyatkozas-a-spitzbergakon/" target="_blank" rel="noopener noreferrer"><small>2015</small><div>Magyar Csillagászati Egyesület<span>A hét képe · Spitzbergák</span></div></a><a href="https://hvg.hu/nagyitas/20140321_a_fenyirok_varosa_nagyitas" target="_blank" rel="noopener noreferrer"><small>2014</small><div>HVG<span>A fényírók városa · Budapest, 13. kép</span></div></a></section></article></dialog><dialog id="contact" class="page"><button class="close" aria-label="Bezárás" onclick="this.parentElement.close()">×</button><article><h2>Kapcsolat</h2><p>Esküvőt vagy rendezvényt szervezel? Írd meg, mikor és hol lesz, és milyen pillanatokat szeretnél viszontlátni a képeken.</p><p>Ha egy fotót közölnél vagy nyomatként szeretnél megrendelni, küldd el a kép címét és a tervezett felhasználást.</p><a href="https://www.facebook.com/gyula.csernok.7" target="_blank" rel="noopener noreferrer">Csernok Gyula a Facebookon</a></article></dialog><dialog id="viewer">
+<header><span id="series"></span></header>
+<button class="close" aria-label="Bezárás" onclick="viewer.close()">×</button>
+<div id="frame"><img id="photo" alt=""></div>
+<footer><button class="prev" onclick="slide(-1)" aria-label="Előző kép"></button><div aria-live="polite"><h2 id="caption"></h2><p id="story"></p><a id="source" target="_blank" rel="noopener noreferrer"></a></div><button class="next" onclick="slide(1)" aria-label="Következő kép"></button></footer>
+</dialog>
+<script src="gallery.js"></script>
+</body></html>
