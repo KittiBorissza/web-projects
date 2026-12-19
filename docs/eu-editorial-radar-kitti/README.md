@@ -25,3 +25,10 @@ Open one source, follow its story into the calendar, then test the poster and vi
 ---
 
 Designed and built by [Kitti Borissza](https://kitti.borissza.com/)
+
+
+## Mini case study
+
+- **Starting point:** Policy monitoring produces more information than an editorial team can publish.
+- **What I built:** A review workspace connecting source briefings, story choices, a calendar and creative examples.
+- **Design rationale:** The workflow makes the editorial reasoning visible instead of presenting a calendar of unexplained content ideas.
