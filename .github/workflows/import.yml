@@ -1,0 +1,31 @@
+name: Import static projects
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/import.yml']
+permissions:
+  contents: write
+jobs:
+  unpack:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Expand and verify ten public sites
+        run: |
+          set -eu
+          test ! -d docs
+          mkdir docs
+          for file in *.zip; do
+            unzip -q "$file" -d docs
+            test -s "docs/$(basename "$file" .zip)/index.html"
+          done
+          test "$(find docs -mindepth 2 -maxdepth 2 -name index.html | wc -l)" = 10
+          touch docs/.nojekyll
+          echo '<!doctype html><html lang="hu"><meta charset="utf-8"><meta name="robots" content="noindex,nofollow"><title>Webprojektek</title><p>Az előnézetet a kapott közvetlen linken nyithatod meg.</p></html>' > docs/index.html
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git rm -- *.zip
+          git add docs
+          git commit -m 'Organize ten editable static sites under docs for GitHub Pages'
+          git push origin HEAD:main
