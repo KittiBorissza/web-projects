@@ -32,3 +32,10 @@ Open [the Napalatti preview](http://127.0.0.1:8000/napalatti-ter/) or substitute
 ## Publication and rights
 
 Everything committed here is public, including assets for previews that ask search engines to skip indexing. Keep drafts and private data elsewhere. Photography, logos and editorial work remain with their respective rights holders.
+
+
+## Mini case study
+
+- **Starting point:** Each client and concept has a different audience and desired visitor action.
+- **What I built:** Separate deployable websites and prototypes with project-specific designs, editing guides and direct preview links.
+- **Design rationale:** A shared hosting and maintenance model does not require a shared visual template.
