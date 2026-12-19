@@ -25,3 +25,10 @@ Try a correct and an incorrect answer, then check progress and restart behaviour
 ---
 
 Designed and built by [Kitti Borissza](https://kitti.borissza.com/)
+
+
+## Mini case study
+
+- **Starting point:** Bitcoin community references are easy to repeat but their origins and context can be lost.
+- **What I built:** A 100-question quiz with answers, explanations and source references, plus a separate short edition.
+- **Design rationale:** The interactive format lets people test themselves and discover context at their own pace; scores are for entertainment, not expertise certification.
