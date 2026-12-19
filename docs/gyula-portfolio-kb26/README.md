@@ -25,3 +25,10 @@ Nyisd meg mindhárom sorozatot, lapozz előre és vissza, majd ellenőrizz egy k
 ---
 
 Webdesign és megvalósítás [Kitti Borissza](https://kitti.borissza.com/)
+
+
+## Rövid esettanulmány
+
+- **Kiindulás:** A különböző fotós műfajokat úgy kell bemutatni, hogy maga a kép maradjon a főszereplő.
+- **Megoldás:** Három képközpontú sorozat, közvetlen galériabejárás és az eredeti publikációkra mutató linkek.
+- **Miért így?** A természetfotók, színpadi munkák és esküvők külön fedezhetők fel, a visszafogott felület pedig a fotókra irányítja a figyelmet.
