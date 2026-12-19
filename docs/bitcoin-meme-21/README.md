@@ -25,3 +25,10 @@ Complete 21 questions, check the score and start a fresh round.
 ---
 
 Designed and built by [Kitti Borissza](https://kitti.borissza.com/)
+
+
+## Mini case study
+
+- **Starting point:** A 100-question quiz is a substantial time commitment for casual players.
+- **What I built:** A replayable 21-question challenge with a fresh draw from the pool.
+- **Design rationale:** Short rounds make it easier to start, complete and replay without removing the full edition.
