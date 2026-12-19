@@ -25,3 +25,10 @@ Change one model input, open the supporting evidence and check that the explanat
 ---
 
 Designed and built by [Kitti Borissza](https://kitti.borissza.com/)
+
+
+## Mini case study
+
+- **Starting point:** An acquisition plan is hard to evaluate when channel assumptions and proposed experiments are disconnected.
+- **What I built:** An independent workspace connecting research, an adjustable forecast and experiment planning.
+- **Design rationale:** Reviewers can identify what could change the forecast; it is a proposal, not measured campaign performance.
