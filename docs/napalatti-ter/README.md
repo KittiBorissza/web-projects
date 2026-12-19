@@ -6,6 +6,12 @@ Egy szervezőnek látnia kell, hogyan fér el a csoportja, mennyibe kerül a ter
 
 [A tér](a-ter/) · [Terembérlés](teremberles/) · [Szervezőknek](szervezoknek/) · [English](en/)
 
+## Rövid esettanulmány
+
+- **Kiindulás:** A közösségi tér hangulata önmagában nem válaszolja meg egy workshop-szervező gyakorlati kérdéseit: hányan férnek el, hogyan rendezhető be, és mennyi a bérlés.
+- **Megoldás:** A meglévő arculatra és helyszínfotókra épülő, kétnyelvű, szervezőközpontú előnézetet készítettem, fotóbejárással, berendezési ábrákkal, kapacitásokkal, árakkal és közvetlen foglalási linkkel. A külső foglalási rendszerhez nem nyúltam.
+- **Miért így?** A látogató még a kapcsolatfelvétel előtt el tudja képzelni a saját eseményét a térben.
+
 ## Szerkesztés
 
 A magyar oldalak mellé az [en](en/) könyvtárban tartoznak az angol változatok. A közös megjelenést a [lap.css](lap.css), az interakciókat a [lap.js](lap.js) kezeli. A foglalás külső rendszerbe vezet.
