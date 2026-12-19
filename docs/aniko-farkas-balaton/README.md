@@ -25,3 +25,10 @@ Válts nyelvet a Stúdió oldalon, nyisd meg a Konyhát, majd ellenőrizd az el�
 ---
 
 Webdesign és megvalósítás [Kitti Borissza](https://kitti.borissza.com/)
+
+
+## Rövid esettanulmány
+
+- **Kiindulás:** A korábbi honlap lecserélésekor Anikó eltérő igényekre válaszoló szolgáltatásait kellett egy márkába rendezni.
+- **Megoldás:** Kétnyelvű oldal külön Stúdió és Konyha útvonallal, privát séf-, masszázs- és arcápolási ajánlatokkal.
+- **Miért így?** Az érdeklődő azonnal megtalálja a saját igényét, miközben a személyes, holisztikus megközelítés összeköti a szolgáltatásokat.
