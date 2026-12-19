@@ -25,3 +25,10 @@ A fiatal nőknek és az édesanyáknak szóló ágról is juss el a kapcsolatfel
 ---
 
 Webdesign és megvalósítás [Kitti Borissza](https://kitti.borissza.com/)
+
+
+## Rövid esettanulmány
+
+- **Kiindulás:** Fiatal nőknek és édesanyáknak már az első találkozó előtt fontos lehet a biztonság, a találkozás menete és az árak tisztázása.
+- **Megoldás:** Két célcsoport szerinti útvonal, sétálós és online lehetőség, árak, ingyenes első beszélgetés és visszafogott, meleg tónusú vizuális világ.
+- **Miért így?** A nyugodt megjelenés és az egyértelmű információ a jelentkezés körüli bizonytalanság csökkentését szolgálja.
