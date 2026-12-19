@@ -25,3 +25,10 @@ Try the in-page navigation and open both PDFs. This is my independent proposal f
 ---
 
 Designed and built by [Kitti Borissza](https://kitti.borissza.com/)
+
+
+## Mini case study
+
+- **Starting point:** Event sponsorship is about the partner experience across the event cycle, not only logo placement.
+- **What I built:** An independent role-application microsite with a sponsorship proposal, a first-90-days plan and relevant career evidence.
+- **Design rationale:** A hiring team can inspect concrete work and renewal-oriented reasoning; the plan is proposed, not executed.
