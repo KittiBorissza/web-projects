@@ -25,3 +25,10 @@ Kiküldés előtt ellenőrizd az események dátumait, a térképet és a levele
 ---
 
 Webdesign és megvalósítás [Kitti Borissza](https://kitti.borissza.com/)
+
+
+## Rövid esettanulmány
+
+- **Kiindulás:** A hely atmoszféráját és a programok, kalákák, saját események eltérő útvonalait egyetlen oldalon kellett összefogni.
+- **Megoldás:** Helyszínfotók, természetközeli vizuális világ, szekciókra bontott bemutatkozás, programok, jelentkezés és GYIK.
+- **Miért így?** A látogató megértheti, milyen hely az Őserdő, majd a saját szándéka szerint választhat következő lépést.
