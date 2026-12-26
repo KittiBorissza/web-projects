@@ -13,7 +13,6 @@ I build websites for people who need visitors to do something specific, from boo
 | Farkas Anikó · Balatonalmádi | [Open](https://kittiborissza.github.io/web-projects/aniko-farkas-balaton/) | [aniko-farkas-balaton](docs/aniko-farkas-balaton/) |
 | Csernok Gyula · Fotográfia | [Open](https://kittiborissza.github.io/web-projects/gyula-portfolio-kb26/) | [gyula-portfolio-kb26](docs/gyula-portfolio-kb26/) |
 | Őserdő Központ · statikus változat | [Open](https://kittiborissza.github.io/web-projects/oserdo-kozpont/) | [oserdo-kozpont](docs/oserdo-kozpont/) |
-| Invity Growth Desk | [Open](https://kittiborissza.github.io/web-projects/invity-growth-desk-kitti/) | [invity-growth-desk-kitti](docs/invity-growth-desk-kitti/) |
 | EU Radar · Editorial workspace | [Open](https://kittiborissza.github.io/web-projects/eu-editorial-radar-kitti/) | [eu-editorial-radar-kitti](docs/eu-editorial-radar-kitti/) |
 | TokenizeThis 2027 · Sponsorship proposal | [Open](https://kittiborissza.github.io/web-projects/kitti-tokenizethis-2027/) | [kitti-tokenizethis-2027](docs/kitti-tokenizethis-2027/) |
 | Bitcoin Meme Quiz · 21 questions | [Open](https://kittiborissza.github.io/web-projects/bitcoin-meme-21/) | [bitcoin-meme-21](docs/bitcoin-meme-21/) |
