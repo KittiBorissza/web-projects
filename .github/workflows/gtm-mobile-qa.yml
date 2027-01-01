@@ -39,7 +39,13 @@ jobs:
               const val=async id=>(await page.locator('#'+id).textContent()).replace(/\s/g,'');
               assert.equal(await page.locator('meta[name=robots]').getAttribute('content'),'noindex,nofollow,noarchive');
               assert.equal(await page.locator('input[type=range]').count(),17);
-              assert.equal(await val('clicks'),'1200');
+              assert.equal(await val('clicks'),'180');
+              assert.equal(await val('gmv'),'33750Ft');
+              assert.equal(await val('bookings'),'2,3');
+              await page.locator('#seo details summary').click();
+              assert.equal(await page.locator('#seo details tbody tr').count(),144);
+              assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),true,'search data table overflows viewport');
+              await page.locator('#seo details summary').click();
               assert.equal(await val('mrr'),'149000Ft');
               assert.equal(await val('roiHours'),'3,7óra');
               assert.equal(await val('roiBookings'),'2');
@@ -49,9 +55,9 @@ jobs:
               assert.equal(await page.locator('#cities .barrow').count(),12);
               await page.locator('[data-city=pilot]').click();
               await page.locator('[data-seo=high]').click();
-              assert.equal(await val('clicks'),'4500');
-              await page.locator('#searches').fill('20000');
-              assert.equal(await val('clicks'),'3600');
+              assert.equal(await val('clicks'),'540');
+              await page.locator('#searches').fill('2000');
+              assert.equal(await val('clicks'),'360');
               await page.locator('[data-seo=base]').click();
               await page.locator('#seo').scrollIntoViewIfNeeded();
               await page.locator('#searches').scrollIntoViewIfNeeded();
@@ -96,3 +102,4 @@ jobs:
           name: gtm-responsive-screenshots
           path: gtm-qa/
           retention-days: 1
+
